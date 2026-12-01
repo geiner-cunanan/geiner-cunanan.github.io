@@ -162,6 +162,8 @@
   .tags { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; }
   .tags li { background: var(--tag); border-radius: 8px; padding: 5px 11px; font-size: 14px; font-weight: 500; }
   .full { grid-column: 1 / -1; }
+  .demo video { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: 14px; border: 1px solid var(--line); background: #0f1720; }
+  .demo .note { color: var(--muted); font-size: 15px; margin: 12px 0 0; }
   .status { grid-column: 1 / -1; border-left: 3px solid var(--accent); padding: 4px 0 4px 18px; color: var(--muted); font-size: 15.5px; }
   .status b { color: var(--ink); }
   @media (max-width: 860px) {
@@ -495,6 +497,13 @@
         </ol>
 
         <div class="case-body">
+          <div class="full demo">
+            <h4>Watch it run · 1.5 minutes</h4>
+            <video controls preload="metadata" playsinline src="online-exam-demo.webm#t=24"
+                   aria-label="Screen recording of Online Exam: a professor creates and publishes an exam, a student joins and takes it, and the professor sees the result"></video>
+            <p class="note">Recorded with demo accounts. A professor uploads questions and publishes the exam, a student joins,
+              is accepted and takes it, and the result appears for both.</p>
+          </div>
           <div>
             <h4>The idea</h4>
             <p>Writing exam questions takes time, and a plain share link lets anyone in. This app
