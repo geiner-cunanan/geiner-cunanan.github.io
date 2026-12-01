@@ -142,6 +142,8 @@
   .case-head p { margin: 0; color: var(--muted); max-width: 60ch; }
   .meta { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 14px; font-size: 14px; color: var(--muted); }
   .meta b { color: var(--ink); font-weight: 600; }
+  .visit { display: inline-block; margin-top: 16px; font-weight: 600; color: var(--accent); text-decoration: none; border-bottom: 1.5px solid currentColor; padding-bottom: 1px; }
+  .visit:hover { opacity: .8; }
 
   .flow { list-style: none; margin: 0; padding: 26px 36px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; background: var(--accent-soft); counter-reset: step; }
   .flow li { position: relative; background: var(--surface); border-radius: 14px; padding: 18px 18px 18px; counter-increment: step; font-size: 15px; line-height: 1.5; color: var(--muted); }
@@ -330,6 +332,7 @@
               <span><b>Year</b> 2026</span>
               <span><b>Role</b> Everything: product, design, code, tests, deployment</span>
             </div>
+            <a class="visit" href="https://app.gmcsystems.org" target="_blank" rel="noopener">Visit app.gmcsystems.org <span aria-hidden="true">↗</span></a>
           </div>
         </div>
 
